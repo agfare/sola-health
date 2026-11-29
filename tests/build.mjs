@@ -157,11 +157,13 @@ function analyticsSnippet() {
   // Until the visitor accepts cookies (or after Decline) PostHog runs cookieless: no cookies or
   // storage, no IP. After Accept it uses cookies and normal GeoIP. Timezone and browser language
   // go with every event as a rough country hint for the cookieless part.
+  // run_id is a random id per page load, so a funnel can follow one test run even when the visitor
+  // clicks Accept mid-test and PostHog switches from the cookieless id to a cookie id.
   return `<script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify reset register opt_in_capturing opt_out_capturing".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-(function(){var tz='',lang='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}lang=navigator.language||'';
+(function(){var tz='',lang='',run='';try{run=(crypto.randomUUID&&crypto.randomUUID())||''}catch(e){}if(!run)run=Date.now().toString(36)+Math.random().toString(36).slice(2);try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}lang=navigator.language||'';
 posthog.init(${JSON.stringify(posthogKey)},{api_host:${JSON.stringify(config.posthog.host)},${config.posthog.uiHost ? `ui_host:${JSON.stringify(config.posthog.uiHost)},` : ''}cookieless_mode:'on_reject',opt_out_capturing_by_default:true,person_profiles:'never',autocapture:false,disable_session_recording:true,disable_surveys:true,capture_performance:false,capture_heatmaps:false,capture_dead_clicks:false,capture_exceptions:false,
-before_send:function(ev){if(ev&&ev.properties){ev.properties.source='web-tests';ev.properties.tz=tz;ev.properties.browser_language=lang;ev.properties.page_language=document.documentElement.lang;}return ev;}});})();
+before_send:function(ev){if(ev&&ev.properties){ev.properties.source='web-tests';ev.properties.run_id=run;ev.properties.tz=tz;ev.properties.browser_language=lang;ev.properties.page_language=document.documentElement.lang;}return ev;}});})();
 </script>`;
 }
 
