@@ -8,7 +8,7 @@ export default {
   appStore: {
     url: 'https://apps.apple.com/app/id6805098957',
     /** App Store Connect provider token (Analytics → Campaigns → "Generate link"). Without it `ct` is not attributed. */
-    providerToken: '',
+    providerToken: '129359238',
     /** Campaign token prefix; the test id is appended, e.g. "web-phq-9". */
     campaignPrefix: 'web-',
     /** iOS Safari Smart App Banner on every page. Its installs are not attributed to a `ct` campaign. */
