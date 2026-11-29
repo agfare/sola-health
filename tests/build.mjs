@@ -223,7 +223,7 @@ ${analyticsSnippet()}
   <a class="brand" href="${locale.home}"><img src="${assets}/img/logo.svg" alt="" width="28" height="28"><span>Sola</span></a>
   <div class="header-actions">
     ${switcher}
-    <a class="header-link" href="${esc(appStoreLink(locale.lang === 'en' ? 'header' : `${locale.lang}-header`))}" data-event="appstore_click" data-placement="header">${esc(t.header.getApp)}</a>
+    <a class="header-link" href="${esc(appStoreLink(locale.lang === 'en' ? 'header' : `${locale.lang}-header`))}" target="_blank" rel="noopener" data-event="appstore_click" data-placement="header">${esc(t.header.getApp)}</a>
   </div>
 </header>
 <main>
