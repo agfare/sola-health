@@ -24,8 +24,8 @@ export default {
    * Requires PostHog → Settings → Project → Web analytics → "Enable cookieless tracking", otherwise
    * events from visitors who did not accept are dropped. Can be overridden with the POSTHOG_KEY env var.
    */
-  // Shared with the app's project (free plan = one project). Web events carry source='web-tests' and $host www.sola-app.health.
-  posthog: { key: 'phc_tKSroaUjk5zMaNUVP4cTg7ENLXdND9yncQauNxnsDJDR', host: 'https://eu.i.posthog.com' },
+  // Shared with the app's project (free plan = one project). host = the landing's managed reverse proxy (fewer ad-blocker losses). Web events carry source='web-tests' and $host www.sola-app.health.
+  posthog: { key: 'phc_tKSroaUjk5zMaNUVP4cTg7ENLXdND9yncQauNxnsDJDR', host: 'https://k.sola-app.health', uiHost: 'https://eu.posthog.com' },
 
   /**
    * Tests that are built. ISI and PSS-10 are left out until their licences for commercial
