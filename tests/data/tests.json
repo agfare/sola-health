@@ -1,0 +1,2180 @@
+[
+  {
+    "code": "PHQ-9",
+    "intro": {
+      "id": "phq-9",
+      "title": "Patient health questionnaire (PHQ-9)",
+      "questionsCount": 9,
+      "durationLabel": "2–5 min for execution",
+      "description": "The questionnaire helps assess the severity of depressive symptoms and can be used for initial screening, ongoing symptom monitoring, and evaluating treatment effectiveness."
+    },
+    "prompt": "Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+    "hint": "Choose one option for each statement",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Little interest or pleasure in doing things",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Feeling down, depressed or hopeless",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Trouble falling or staying asleep, or sleeping too much",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Feeling tired or having little energy",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Poor appetite or overeating",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "Feeling bad about yourself — or that you are a failure or have let yourself or your family down",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "text": "Trouble concentrating on things, such as reading the newspaper or watching television",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "text": "Moving or speaking so slowly that other people could have noticed. Or the opposite — being so fidgety or restless that you have been moving around a lot more than usual",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q9",
+        "text": "Thoughts that you would be better off dead, or of hurting yourself in some way",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kroenke K, Spitzer RL, Williams JBW, 2001",
+        "title": "The PHQ-9: validity of a brief depression severity measure",
+        "url": "https://doi.org/10.1046/j.1525-1497.2001.016009606.x"
+      }
+    ]
+  },
+  {
+    "code": "GAD-7",
+    "intro": {
+      "id": "gad-7",
+      "title": "Generalized Anxiety Disorder scale (GAD-7)",
+      "questionsCount": 7,
+      "durationLabel": "2–3 min for execution",
+      "description": "A brief questionnaire that measures the frequency and severity of common anxiety symptoms over the last two weeks."
+    },
+    "prompt": "Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+    "hint": "Choose one option for each statement",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Feeling nervous, anxious, or on edge",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Not being able to stop or control worrying",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Worrying too much about different things",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Trouble relaxing",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Being so restless that it is hard to sit still",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "Becoming easily annoyed or irritable",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "text": "Feeling afraid, as if something awful might happen",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "Several days"
+          },
+          {
+            "value": 2,
+            "label": "More than half the days"
+          },
+          {
+            "value": 3,
+            "label": "Nearly every day"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Spitzer RL, Kroenke K, Williams JBW, Löwe B, 2006",
+        "title": "A brief measure for assessing generalized anxiety disorder: the GAD-7",
+        "url": "https://doi.org/10.1001/archinte.166.10.1092"
+      }
+    ]
+  },
+  {
+    "code": "PSS-10",
+    "intro": {
+      "id": "pss-10",
+      "title": "Perceived Stress Scale (PSS-10)",
+      "questionsCount": 10,
+      "durationLabel": "3–5 min for execution",
+      "description": "The questionnaire measures how unpredictable, uncontrollable, and overloaded life has felt during the last month."
+    },
+    "prompt": "During the last month, how often have you felt or thought the following?",
+    "hint": "Choose the option that is the best estimate for each statement",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Been upset because of something that happened unexpectedly?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Never"
+          },
+          {
+            "value": 1,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 3,
+            "label": "Fairly often"
+          },
+          {
+            "value": 4,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Felt that you were unable to control the important things in your life?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Never"
+          },
+          {
+            "value": 1,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 3,
+            "label": "Fairly often"
+          },
+          {
+            "value": 4,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Felt nervous and stressed?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Never"
+          },
+          {
+            "value": 1,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 3,
+            "label": "Fairly often"
+          },
+          {
+            "value": 4,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Felt confident about your ability to handle your personal problems?",
+        "answers": [
+          {
+            "value": 4,
+            "label": "Never"
+          },
+          {
+            "value": 3,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 1,
+            "label": "Fairly often"
+          },
+          {
+            "value": 0,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Felt that things were going your way?",
+        "answers": [
+          {
+            "value": 4,
+            "label": "Never"
+          },
+          {
+            "value": 3,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 1,
+            "label": "Fairly often"
+          },
+          {
+            "value": 0,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "Found that you could not cope with all the things that you had to do?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Never"
+          },
+          {
+            "value": 1,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 3,
+            "label": "Fairly often"
+          },
+          {
+            "value": 4,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "text": "Been able to control irritations in your life?",
+        "answers": [
+          {
+            "value": 4,
+            "label": "Never"
+          },
+          {
+            "value": 3,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 1,
+            "label": "Fairly often"
+          },
+          {
+            "value": 0,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "text": "Felt that you were on top of things?",
+        "answers": [
+          {
+            "value": 4,
+            "label": "Never"
+          },
+          {
+            "value": 3,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 1,
+            "label": "Fairly often"
+          },
+          {
+            "value": 0,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q9",
+        "text": "Been angered because of things that happened that were outside of your control?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Never"
+          },
+          {
+            "value": 1,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 3,
+            "label": "Fairly often"
+          },
+          {
+            "value": 4,
+            "label": "Very often"
+          }
+        ]
+      },
+      {
+        "id": "q10",
+        "text": "Felt difficulties were piling up so high that you could not overcome them?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Never"
+          },
+          {
+            "value": 1,
+            "label": "Almost never"
+          },
+          {
+            "value": 2,
+            "label": "Sometimes"
+          },
+          {
+            "value": 3,
+            "label": "Fairly often"
+          },
+          {
+            "value": 4,
+            "label": "Very often"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cohen S, Kamarck T, Mermelstein R, 1983",
+        "title": "A global measure of perceived stress",
+        "url": "https://doi.org/10.2307/2136404"
+      }
+    ]
+  },
+  {
+    "code": "ISI",
+    "intro": {
+      "id": "isi",
+      "title": "Insomnia Severity Index (ISI)",
+      "questionsCount": 7,
+      "durationLabel": "2–4 min for execution",
+      "description": "A brief measure of current insomnia symptoms, sleep satisfaction, and the impact of sleep problems on daily life."
+    },
+    "prompt": "Please rate your current sleep problems during the last 2 weeks.",
+    "hint": "Choose one option for each question",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Difficulty falling asleep",
+        "answers": [
+          {
+            "value": 0,
+            "label": "None"
+          },
+          {
+            "value": 1,
+            "label": "Mild"
+          },
+          {
+            "value": 2,
+            "label": "Moderate"
+          },
+          {
+            "value": 3,
+            "label": "Severe"
+          },
+          {
+            "value": 4,
+            "label": "Very severe"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Difficulty staying asleep",
+        "answers": [
+          {
+            "value": 0,
+            "label": "None"
+          },
+          {
+            "value": 1,
+            "label": "Mild"
+          },
+          {
+            "value": 2,
+            "label": "Moderate"
+          },
+          {
+            "value": 3,
+            "label": "Severe"
+          },
+          {
+            "value": 4,
+            "label": "Very severe"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Problem waking up too early",
+        "answers": [
+          {
+            "value": 0,
+            "label": "None"
+          },
+          {
+            "value": 1,
+            "label": "Mild"
+          },
+          {
+            "value": 2,
+            "label": "Moderate"
+          },
+          {
+            "value": 3,
+            "label": "Severe"
+          },
+          {
+            "value": 4,
+            "label": "Very severe"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "How satisfied or dissatisfied are you with your current sleep pattern?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Very satisfied"
+          },
+          {
+            "value": 1,
+            "label": "Satisfied"
+          },
+          {
+            "value": 2,
+            "label": "Moderately satisfied"
+          },
+          {
+            "value": 3,
+            "label": "Dissatisfied"
+          },
+          {
+            "value": 4,
+            "label": "Very dissatisfied"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "How noticeable to others do you think your sleep problem is in terms of impairing the quality of your life?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all noticeable"
+          },
+          {
+            "value": 1,
+            "label": "A little"
+          },
+          {
+            "value": 2,
+            "label": "Somewhat"
+          },
+          {
+            "value": 3,
+            "label": "Much"
+          },
+          {
+            "value": 4,
+            "label": "Very much noticeable"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "How worried or distressed are you about your current sleep problem?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all worried"
+          },
+          {
+            "value": 1,
+            "label": "A little"
+          },
+          {
+            "value": 2,
+            "label": "Somewhat"
+          },
+          {
+            "value": 3,
+            "label": "Much"
+          },
+          {
+            "value": 4,
+            "label": "Very much worried"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "text": "To what extent does your sleep problem currently interfere with your daily functioning?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all interfering"
+          },
+          {
+            "value": 1,
+            "label": "A little"
+          },
+          {
+            "value": 2,
+            "label": "Somewhat"
+          },
+          {
+            "value": 3,
+            "label": "Much"
+          },
+          {
+            "value": 4,
+            "label": "Very much interfering"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bastien CH, Vallières A, Morin CM, 2001",
+        "title": "Validation of the Insomnia Severity Index as an outcome measure for insomnia research",
+        "url": "https://doi.org/10.1016/S1389-9457(00)00065-4"
+      }
+    ]
+  },
+  {
+    "code": "SCOFF",
+    "intro": {
+      "id": "scoff",
+      "title": "SCOFF Eating Disorder Questionnaire",
+      "questionsCount": 5,
+      "durationLabel": "1–2 min for execution",
+      "description": "A five-question screening tool for signs that may be associated with an eating disorder."
+    },
+    "prompt": "Please answer each question as honestly as possible.",
+    "hint": "Choose Yes or No for each question",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Do you make yourself sick because you feel uncomfortably full?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "No"
+          },
+          {
+            "value": 1,
+            "label": "Yes"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Do you worry that you have lost control over how much you eat?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "No"
+          },
+          {
+            "value": 1,
+            "label": "Yes"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Have you recently lost more than one stone (14 lb / 6.35 kg) in a 3-month period?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "No"
+          },
+          {
+            "value": 1,
+            "label": "Yes"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Do you believe yourself to be fat when others say you are too thin?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "No"
+          },
+          {
+            "value": 1,
+            "label": "Yes"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Would you say that food dominates your life?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "No"
+          },
+          {
+            "value": 1,
+            "label": "Yes"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Morgan JF, Reid F, Lacey JH, 1999",
+        "title": "The SCOFF questionnaire: assessment of a new screening tool for eating disorders",
+        "url": "https://doi.org/10.1136/bmj.319.7223.1467"
+      }
+    ]
+  },
+  {
+    "code": "RSE",
+    "intro": {
+      "id": "rse",
+      "title": "Rosenberg Self-Esteem Scale (RSE)",
+      "questionsCount": 10,
+      "durationLabel": "2–4 min for execution",
+      "description": "A questionnaire that measures general feelings of self-worth and self-acceptance."
+    },
+    "prompt": "Indicate how strongly you agree or disagree with each statement.",
+    "hint": "Choose one option for each statement",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "On the whole, I am satisfied with myself.",
+        "answers": [
+          {
+            "value": 3,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 2,
+            "label": "Agree"
+          },
+          {
+            "value": 1,
+            "label": "Disagree"
+          },
+          {
+            "value": 0,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "At times, I think I am no good at all.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 1,
+            "label": "Agree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "I feel that I have a number of good qualities.",
+        "answers": [
+          {
+            "value": 3,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 2,
+            "label": "Agree"
+          },
+          {
+            "value": 1,
+            "label": "Disagree"
+          },
+          {
+            "value": 0,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "I am able to do things as well as most other people.",
+        "answers": [
+          {
+            "value": 3,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 2,
+            "label": "Agree"
+          },
+          {
+            "value": 1,
+            "label": "Disagree"
+          },
+          {
+            "value": 0,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "I feel I do not have much to be proud of.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 1,
+            "label": "Agree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "I certainly feel useless at times.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 1,
+            "label": "Agree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "text": "I feel that I am a person of worth, at least on an equal plane with others.",
+        "answers": [
+          {
+            "value": 3,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 2,
+            "label": "Agree"
+          },
+          {
+            "value": 1,
+            "label": "Disagree"
+          },
+          {
+            "value": 0,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "text": "I wish I could have more respect for myself.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 1,
+            "label": "Agree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q9",
+        "text": "All in all, I am inclined to feel that I am a failure.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 1,
+            "label": "Agree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Strongly disagree"
+          }
+        ]
+      },
+      {
+        "id": "q10",
+        "text": "I take a positive attitude toward myself.",
+        "answers": [
+          {
+            "value": 3,
+            "label": "Strongly agree"
+          },
+          {
+            "value": 2,
+            "label": "Agree"
+          },
+          {
+            "value": 1,
+            "label": "Disagree"
+          },
+          {
+            "value": 0,
+            "label": "Strongly disagree"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rosenberg M, 1965",
+        "title": "Society and the Adolescent Self-Image",
+        "url": "https://doi.org/10.1515/9781400876136"
+      }
+    ]
+  },
+  {
+    "code": "SWLS",
+    "intro": {
+      "id": "swls",
+      "title": "Satisfaction With Life Scale (SWLS)",
+      "questionsCount": 5,
+      "durationLabel": "1–2 min for execution",
+      "description": "A brief measure of overall cognitive judgments of satisfaction with life."
+    },
+    "prompt": "Indicate how strongly you agree or disagree with each statement.",
+    "hint": "Please be open and honest in your responses",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "In most ways my life is close to my ideal.",
+        "answers": [
+          {
+            "value": 1,
+            "label": "Strongly disagree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Slightly disagree"
+          },
+          {
+            "value": 4,
+            "label": "Neither agree nor disagree"
+          },
+          {
+            "value": 5,
+            "label": "Slightly agree"
+          },
+          {
+            "value": 6,
+            "label": "Agree"
+          },
+          {
+            "value": 7,
+            "label": "Strongly agree"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "The conditions of my life are excellent.",
+        "answers": [
+          {
+            "value": 1,
+            "label": "Strongly disagree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Slightly disagree"
+          },
+          {
+            "value": 4,
+            "label": "Neither agree nor disagree"
+          },
+          {
+            "value": 5,
+            "label": "Slightly agree"
+          },
+          {
+            "value": 6,
+            "label": "Agree"
+          },
+          {
+            "value": 7,
+            "label": "Strongly agree"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "I am satisfied with my life.",
+        "answers": [
+          {
+            "value": 1,
+            "label": "Strongly disagree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Slightly disagree"
+          },
+          {
+            "value": 4,
+            "label": "Neither agree nor disagree"
+          },
+          {
+            "value": 5,
+            "label": "Slightly agree"
+          },
+          {
+            "value": 6,
+            "label": "Agree"
+          },
+          {
+            "value": 7,
+            "label": "Strongly agree"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "So far I have gotten the important things I want in life.",
+        "answers": [
+          {
+            "value": 1,
+            "label": "Strongly disagree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Slightly disagree"
+          },
+          {
+            "value": 4,
+            "label": "Neither agree nor disagree"
+          },
+          {
+            "value": 5,
+            "label": "Slightly agree"
+          },
+          {
+            "value": 6,
+            "label": "Agree"
+          },
+          {
+            "value": 7,
+            "label": "Strongly agree"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "If I could live my life over, I would change almost nothing.",
+        "answers": [
+          {
+            "value": 1,
+            "label": "Strongly disagree"
+          },
+          {
+            "value": 2,
+            "label": "Disagree"
+          },
+          {
+            "value": 3,
+            "label": "Slightly disagree"
+          },
+          {
+            "value": 4,
+            "label": "Neither agree nor disagree"
+          },
+          {
+            "value": 5,
+            "label": "Slightly agree"
+          },
+          {
+            "value": 6,
+            "label": "Agree"
+          },
+          {
+            "value": 7,
+            "label": "Strongly agree"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Diener E, Emmons RA, Larsen RJ, Griffin S, 1985",
+        "title": "The Satisfaction With Life Scale",
+        "url": "https://doi.org/10.1207/s15327752jpa4901_13"
+      }
+    ]
+  },
+  {
+    "code": "PCL-5",
+    "intro": {
+      "id": "pcl-5",
+      "title": "PTSD Checklist for DSM-5 (PCL-5)",
+      "questionsCount": 20,
+      "durationLabel": "5–10 min for execution",
+      "description": "A self-report measure of symptoms that can occur after a very stressful experience."
+    },
+    "prompt": "Keeping your worst stressful experience in mind, how much have you been bothered by each problem in the past month?",
+    "hint": "Choose one option for each problem",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Repeated, disturbing, and unwanted memories of the stressful experience?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Repeated, disturbing dreams of the stressful experience?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Suddenly feeling or acting as if the stressful experience were actually happening again (as if you were actually back there reliving it)?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Feeling very upset when something reminded you of the stressful experience?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Having strong physical reactions when something reminded you of the stressful experience (for example, heart pounding, trouble breathing, sweating)?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "Avoiding memories, thoughts, or feelings related to the stressful experience?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "text": "Avoiding external reminders of the stressful experience (for example, people, places, conversations, activities, objects, or situations)?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "text": "Trouble remembering important parts of the stressful experience?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q9",
+        "text": "Having strong negative beliefs about yourself, other people, or the world (for example, having thoughts such as: I am bad, there is something seriously wrong with me, no one can be trusted, the world is completely dangerous)?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q10",
+        "text": "Blaming yourself or someone else for the stressful experience or what happened after it?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q11",
+        "text": "Having strong negative feelings such as fear, horror, anger, guilt, or shame?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q12",
+        "text": "Loss of interest in activities that you used to enjoy?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q13",
+        "text": "Feeling distant or cut off from other people?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q14",
+        "text": "Trouble experiencing positive feelings (for example, being unable to feel happiness or have loving feelings for people close to you)?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q15",
+        "text": "Irritable behavior, angry outbursts, or acting aggressively?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q16",
+        "text": "Taking too many risks or doing things that could cause you harm?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q17",
+        "text": "Being superalert, watchful, or on guard?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q18",
+        "text": "Feeling jumpy or easily startled?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q19",
+        "text": "Having difficulty concentrating?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      },
+      {
+        "id": "q20",
+        "text": "Trouble falling or staying asleep?",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Not at all"
+          },
+          {
+            "value": 1,
+            "label": "A little bit"
+          },
+          {
+            "value": 2,
+            "label": "Moderately"
+          },
+          {
+            "value": 3,
+            "label": "Quite a bit"
+          },
+          {
+            "value": 4,
+            "label": "Extremely"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Blevins CA, Weathers FW, Davis MT, Witte TK, Domino JL, 2015",
+        "title": "The PTSD Checklist for DSM-5 (PCL-5)",
+        "url": "https://doi.org/10.1002/jts.22059"
+      },
+      {
+        "label": "National Center for PTSD",
+        "title": "PTSD Checklist for DSM-5 (PCL-5)",
+        "url": "https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp"
+      }
+    ]
+  },
+  {
+    "code": "WSAS",
+    "intro": {
+      "id": "wsas",
+      "title": "Work and Social Adjustment Scale (WSAS)",
+      "questionsCount": 5,
+      "durationLabel": "2–3 min for execution",
+      "description": "A brief measure of how a current mental health difficulty affects work, daily tasks, leisure, and relationships."
+    },
+    "prompt": "How much does your current difficulty impair each area of your life?",
+    "hint": "Choose a value from 0 (not at all) to 8 (very severely)",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Because of my current difficulty, my ability to work is impaired.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "0 — Not at all"
+          },
+          {
+            "value": 1,
+            "label": "1"
+          },
+          {
+            "value": 2,
+            "label": "2 — Slightly"
+          },
+          {
+            "value": 3,
+            "label": "3"
+          },
+          {
+            "value": 4,
+            "label": "4 — Definitely"
+          },
+          {
+            "value": 5,
+            "label": "5"
+          },
+          {
+            "value": 6,
+            "label": "6 — Markedly"
+          },
+          {
+            "value": 7,
+            "label": "7"
+          },
+          {
+            "value": 8,
+            "label": "8 — Very severely"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Because of my current difficulty, my home management (cleaning, tidying, shopping, cooking, looking after home or children, paying bills) is impaired.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "0 — Not at all"
+          },
+          {
+            "value": 1,
+            "label": "1"
+          },
+          {
+            "value": 2,
+            "label": "2 — Slightly"
+          },
+          {
+            "value": 3,
+            "label": "3"
+          },
+          {
+            "value": 4,
+            "label": "4 — Definitely"
+          },
+          {
+            "value": 5,
+            "label": "5"
+          },
+          {
+            "value": 6,
+            "label": "6 — Markedly"
+          },
+          {
+            "value": 7,
+            "label": "7"
+          },
+          {
+            "value": 8,
+            "label": "8 — Very severely"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Because of my current difficulty, my social leisure activities (with other people, such as parties, bars, clubs, outings, visits, dating, or home entertainment) are impaired.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "0 — Not at all"
+          },
+          {
+            "value": 1,
+            "label": "1"
+          },
+          {
+            "value": 2,
+            "label": "2 — Slightly"
+          },
+          {
+            "value": 3,
+            "label": "3"
+          },
+          {
+            "value": 4,
+            "label": "4 — Definitely"
+          },
+          {
+            "value": 5,
+            "label": "5"
+          },
+          {
+            "value": 6,
+            "label": "6 — Markedly"
+          },
+          {
+            "value": 7,
+            "label": "7"
+          },
+          {
+            "value": 8,
+            "label": "8 — Very severely"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Because of my current difficulty, my private leisure activities (done alone, such as reading, gardening, collecting, sewing, or walking alone) are impaired.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "0 — Not at all"
+          },
+          {
+            "value": 1,
+            "label": "1"
+          },
+          {
+            "value": 2,
+            "label": "2 — Slightly"
+          },
+          {
+            "value": 3,
+            "label": "3"
+          },
+          {
+            "value": 4,
+            "label": "4 — Definitely"
+          },
+          {
+            "value": 5,
+            "label": "5"
+          },
+          {
+            "value": 6,
+            "label": "6 — Markedly"
+          },
+          {
+            "value": 7,
+            "label": "7"
+          },
+          {
+            "value": 8,
+            "label": "8 — Very severely"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Because of my current difficulty, my ability to form and maintain close relationships with others, including those I live with, is impaired.",
+        "answers": [
+          {
+            "value": 0,
+            "label": "0 — Not at all"
+          },
+          {
+            "value": 1,
+            "label": "1"
+          },
+          {
+            "value": 2,
+            "label": "2 — Slightly"
+          },
+          {
+            "value": 3,
+            "label": "3"
+          },
+          {
+            "value": 4,
+            "label": "4 — Definitely"
+          },
+          {
+            "value": 5,
+            "label": "5"
+          },
+          {
+            "value": 6,
+            "label": "6 — Markedly"
+          },
+          {
+            "value": 7,
+            "label": "7"
+          },
+          {
+            "value": 8,
+            "label": "8 — Very severely"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mundt JC, Marks IM, Shear MK, Greist JH, 2002",
+        "title": "The Work and Social Adjustment Scale: a simple measure of impairment in functioning",
+        "url": "https://doi.org/10.1192/bjp.180.5.461"
+      }
+    ]
+  }
+]

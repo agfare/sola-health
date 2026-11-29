@@ -1,0 +1,91 @@
+{
+  "PHQ-9": {
+    "code": "PHQ-9",
+    "sources": [
+      {
+        "label": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med. 2001",
+        "url": "https://doi.org/10.1046/j.1525-1497.2001.016009606.x"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 4,
+        "recommendations": [],
+        "title": "Síntomas depresivos mínimos o ausentes",
+        "text": "Tu puntuación está en el rango que los autores del PHQ-9 describen como síntomas mínimos de depresión. Parece que estás manejando bien el estrés cotidiano y mantienes un estado de ánimo estable. Mantenerte activo, cuidar tus rutinas y pasar tiempo con las personas que quieres puede ayudarte a seguir bien."
+      },
+      {
+        "from": 5,
+        "to": 9,
+        "recommendations": [],
+        "title": "Síntomas depresivos leves",
+        "text": "Tu puntuación sugiere síntomas leves de depresión. Las personas en este rango pueden notar bajones de ánimo ocasionales, algo de cansancio o pequeños cambios en el sueño o el apetito, por lo general sin que afecten mucho su vida diaria. Esto es una autoevaluación, no un diagnóstico."
+      },
+      {
+        "from": 10,
+        "to": 14,
+        "recommendations": [],
+        "title": "Síntomas depresivos moderados",
+        "text": "Tu puntuación sugiere síntomas moderados de depresión. Las personas en este rango suelen tener más dificultad para concentrarse, mantenerse motivadas o disfrutar de lo que normalmente les gusta, y pueden notar un efecto en el trabajo, la vida social o la energía. Esto es una autoevaluación, no un diagnóstico. Si estos sentimientos continúan, considera hablar con un médico o un profesional de salud mental."
+      },
+      {
+        "from": 15,
+        "to": 19,
+        "recommendations": [],
+        "title": "Síntomas depresivos moderadamente graves",
+        "text": "Tu puntuación sugiere síntomas de depresión moderadamente graves. Las personas en este rango suelen tener poca energía, tristeza persistente y alteraciones notables en el sueño, las relaciones o el trabajo. Esto es una autoevaluación, no un diagnóstico. Se recomienda hablar con un médico o un profesional de salud mental."
+      },
+      {
+        "from": 20,
+        "to": 27,
+        "recommendations": [],
+        "title": "Síntomas depresivos graves",
+        "text": "Tu puntuación sugiere síntomas graves de depresión. Las personas en este rango suelen sentir que las actividades diarias y las relaciones son muy difíciles de manejar. Esto es una autoevaluación, no un diagnóstico, pero por favor habla pronto con un médico o un profesional de salud mental. Si estás en crisis o tienes pensamientos de hacerte daño, llama de inmediato al número de emergencias de tu país o a una línea de crisis."
+      }
+    ],
+    "retake": "Repítelo en 2 semanas. El test se refiere a las últimas 2 semanas, así que hacerlo cada 2 a 4 semanas es una forma común de seguir los cambios en tu estado de ánimo.",
+    "afterDays": 14
+  },
+  "GAD-7": {
+    "code": "GAD-7",
+    "sources": [
+      {
+        "label": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med. 2006",
+        "url": "https://doi.org/10.1001/archinte.166.10.1092"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 4,
+        "recommendations": [],
+        "title": "Síntomas de ansiedad mínimos",
+        "text": "Tu puntuación está en el rango que los autores del GAD-7 describen como ansiedad mínima. Parece que estás manejando bien las preocupaciones cotidianas. Sentir algo de estrés de vez en cuando es normal y no parece estar afectando tu vida diaria en este momento."
+      },
+      {
+        "from": 5,
+        "to": 9,
+        "recommendations": [],
+        "title": "Síntomas de ansiedad leves",
+        "text": "Tu puntuación sugiere síntomas leves de ansiedad. Las personas en este rango pueden preocuparse un poco más de lo habitual, sentirse algo inquietas o notar tensión muscular, por lo general sin que eso les impida cumplir con sus tareas diarias. Esto es una autoevaluación, no un diagnóstico."
+      },
+      {
+        "from": 10,
+        "to": 14,
+        "recommendations": [],
+        "title": "Síntomas de ansiedad moderados",
+        "text": "Tu puntuación sugiere síntomas moderados de ansiedad. Las personas en este rango suelen sentir preocupación frecuente, nerviosismo o dificultad para relajarse, lo que puede afectar la concentración, el sueño o la comodidad en el trabajo y con otras personas. Esto es una autoevaluación, no un diagnóstico. Si continúa, considera hablar con un médico o un profesional de salud mental."
+      },
+      {
+        "from": 15,
+        "to": 21,
+        "recommendations": [],
+        "title": "Síntomas de ansiedad graves",
+        "text": "Tu puntuación sugiere síntomas graves de ansiedad. Las personas en este rango suelen describir preocupación constante, una sensación de temor, irritabilidad o síntomas físicos como el corazón acelerado, con un fuerte efecto en la vida diaria. Esto es una autoevaluación, no un diagnóstico. Se recomienda hablar con un médico o un profesional de salud mental."
+      }
+    ],
+    "retake": "Repítelo en 2 semanas. El test refleja las últimas 2 semanas, y repetirlo cada 2 a 4 semanas muestra cómo cambian tus síntomas de ansiedad.",
+    "afterDays": 14
+  }
+}

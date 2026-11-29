@@ -1,0 +1,336 @@
+{
+  "PHQ-9": {
+    "code": "PHQ-9",
+    "sources": [
+      {
+        "label": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med. 2001",
+        "url": "https://doi.org/10.1046/j.1525-1497.2001.016009606.x"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 4,
+        "recommendations": [],
+        "title": "Minimal or No Depressive Symptoms",
+        "text": "Your score is in the range the PHQ-9 authors describe as minimal symptoms of depression. You seem to be coping with everyday stress and keeping a stable mood. Staying active, keeping healthy routines and spending time with people you care about can help you stay well."
+      },
+      {
+        "from": 5,
+        "to": 9,
+        "recommendations": [],
+        "title": "Mild Depressive Symptoms",
+        "text": "Your score suggests mild symptoms of depression. People with scores in this range may notice occasional low mood, some tiredness, or small changes in sleep or appetite, usually without major disruption to daily life. This is a self-assessment, not a diagnosis."
+      },
+      {
+        "from": 10,
+        "to": 14,
+        "recommendations": [],
+        "title": "Moderate Depressive Symptoms",
+        "text": "Your score suggests moderate symptoms of depression. People with scores in this range often find it harder to focus, stay motivated or enjoy things they usually like, and may notice an effect on work, social life or energy. This is a self-assessment, not a diagnosis. If these feelings continue, consider talking to a doctor or a mental health professional."
+      },
+      {
+        "from": 15,
+        "to": 19,
+        "recommendations": [],
+        "title": "Moderately Severe Depressive Symptoms",
+        "text": "Your score suggests moderately severe symptoms of depression. People with scores in this range often report low energy, persistent sadness and noticeable disruption to sleep, relationships or work. This is a self-assessment, not a diagnosis. Talking to a doctor or a mental health professional is recommended."
+      },
+      {
+        "from": 20,
+        "to": 27,
+        "recommendations": [],
+        "title": "Severe Depressive Symptoms",
+        "text": "Your score suggests severe symptoms of depression. People with scores in this range often find daily activities and relationships very hard to manage. This is a self-assessment, not a diagnosis, but please talk to a doctor or a mental health professional soon. If you are in crisis or have thoughts of harming yourself, contact your local emergency number or a crisis line right away."
+      }
+    ],
+    "retake": "Retake in 2 weeks. The test covers the past 2 weeks, so checking every 2–4 weeks is a common way to track mood changes.",
+    "afterDays": 14
+  },
+  "GAD-7": {
+    "code": "GAD-7",
+    "sources": [
+      {
+        "label": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med. 2006",
+        "url": "https://doi.org/10.1001/archinte.166.10.1092"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 4,
+        "recommendations": [],
+        "title": "Minimal Anxiety Symptoms",
+        "text": "Your score is in the range the GAD-7 authors describe as minimal anxiety. You seem to be managing everyday worries well. Occasional stress is normal and does not appear to be affecting your daily life right now."
+      },
+      {
+        "from": 5,
+        "to": 9,
+        "recommendations": [],
+        "title": "Mild Anxiety Symptoms",
+        "text": "Your score suggests mild anxiety symptoms. People with scores in this range may worry a bit more than usual, feel slightly restless or notice some muscle tension, usually without it stopping them from handling everyday tasks. This is a self-assessment, not a diagnosis."
+      },
+      {
+        "from": 10,
+        "to": 14,
+        "recommendations": [],
+        "title": "Moderate Anxiety Symptoms",
+        "text": "Your score suggests moderate anxiety symptoms. People with scores in this range often report frequent worry, nervousness or trouble relaxing, which can affect focus, sleep or comfort at work and with others. This is a self-assessment, not a diagnosis. If this continues, consider talking to a doctor or a mental health professional."
+      },
+      {
+        "from": 15,
+        "to": 21,
+        "recommendations": [],
+        "title": "Severe Anxiety Symptoms",
+        "text": "Your score suggests severe anxiety symptoms. People with scores in this range often describe constant worry, a sense of dread, irritability or physical symptoms such as a racing heart, with a strong effect on daily life. This is a self-assessment, not a diagnosis. Talking to a doctor or a mental health professional is recommended."
+      }
+    ],
+    "retake": "Retake in 2 weeks. The test reflects the past 2 weeks, and repeating it every 2–4 weeks shows how your anxiety symptoms are changing.",
+    "afterDays": 14
+  },
+  "ISI": {
+    "code": "ISI",
+    "sources": [
+      {
+        "label": "Bastien CH, Vallières A, Morin CM. Validation of the Insomnia Severity Index as an outcome measure for insomnia research. Sleep Med. 2001",
+        "url": "https://doi.org/10.1016/S1389-9457(00)00065-4"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 7,
+        "recommendations": [],
+        "title": "No Clinically Significant Insomnia",
+        "text": "Your score is in the range the ISI authors describe as no clinically significant insomnia. Your sleep and daytime energy appear to be stable. An occasional poor night can happen to anyone and does not seem to be a pattern for you."
+      },
+      {
+        "from": 8,
+        "to": 14,
+        "recommendations": [],
+        "title": "Subthreshold Insomnia",
+        "text": "Your score is in the subthreshold insomnia range. People with scores in this range may sometimes have trouble falling asleep, wake up at night or feel less refreshed in the morning. This is a self-assessment, not a diagnosis."
+      },
+      {
+        "from": 15,
+        "to": 21,
+        "recommendations": [],
+        "title": "Moderate Insomnia Symptoms",
+        "text": "Your score is in the range the ISI authors describe as clinical insomnia of moderate severity. People with scores in this range often notice sleep problems affecting daytime focus, mood and energy. This is a self-assessment, not a diagnosis. If this continues, consider talking to a doctor."
+      },
+      {
+        "from": 22,
+        "to": 28,
+        "recommendations": [],
+        "title": "Severe Insomnia Symptoms",
+        "text": "Your score is in the range the ISI authors describe as severe clinical insomnia. People with scores in this range often find it very hard to function during the day. This is a self-assessment, not a diagnosis. Talking to a doctor is recommended, since long-term poor sleep affects health."
+      }
+    ],
+    "retake": "Retake in 2 weeks. The test covers your sleep over the past 2 weeks, so this is the shortest interval that shows real change.",
+    "afterDays": 14
+  },
+  "PCL-5": {
+    "code": "PCL-5",
+    "sources": [
+      {
+        "label": "Blevins CA, Weathers FW, Davis MT, Witte TK, Domino JL. The PTSD Checklist for DSM-5 (PCL-5). J Trauma Stress. 2015",
+        "url": "https://doi.org/10.1002/jts.22059"
+      },
+      {
+        "label": "National Center for PTSD, U.S. Department of Veterans Affairs. PTSD Checklist for DSM-5 (PCL-5)",
+        "url": "https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 30,
+        "recommendations": [],
+        "title": "Below the PCL-5 Screening Cutoff",
+        "text": "Your score is below the PCL-5 screening cutoff of 31–33 described by the National Center for PTSD. You may still have stressful days or difficult memories, but they do not appear to form a strong pattern of trauma-related distress right now."
+      },
+      {
+        "from": 31,
+        "to": 80,
+        "recommendations": [],
+        "title": "Above the PCL-5 Screening Cutoff",
+        "text": "Your score is above the PCL-5 screening cutoff of 31–33 described by the National Center for PTSD. People with scores in this range often report distressing memories, feeling on edge, or emotional numbness. This is a self-assessment, not a diagnosis. A doctor or a mental health professional can do a proper assessment and help."
+      }
+    ],
+    "retake": "Retake in 1 month. The test asks about the past month, so monthly checks are a common way to track these symptoms.",
+    "afterDays": 30
+  },
+  "PSS-10": {
+    "code": "PSS-10",
+    "sources": [
+      {
+        "label": "Cohen S, Kamarck T, Mermelstein R. A global measure of perceived stress. J Health Soc Behav. 1983",
+        "url": "https://doi.org/10.2307/2136404"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 13,
+        "recommendations": [],
+        "title": "Low Perceived Stress",
+        "text": "Your score is in the lower range of perceived stress. You seem to feel able to handle daily challenges and keep a sense of control. Occasional stress is normal and does not appear to be overwhelming you."
+      },
+      {
+        "from": 14,
+        "to": 26,
+        "recommendations": [],
+        "title": "Moderate Perceived Stress",
+        "text": "Your score is in the moderate range of perceived stress. People with scores in this range often feel stretched by daily demands at times. Over a long period this can drain energy and focus, so it is worth noticing what adds to your stress."
+      },
+      {
+        "from": 27,
+        "to": 40,
+        "recommendations": [],
+        "title": "High Perceived Stress",
+        "text": "Your score is in the higher range of perceived stress. People with scores in this range often feel overwhelmed and that life is hard to control. This is a self-assessment, not a diagnosis. If stress feels hard to manage, consider talking to a doctor or a mental health professional."
+      }
+    ],
+    "retake": "Retake in 1 month. The test measures your stress over the past month.",
+    "afterDays": 30
+  },
+  "WSAS": {
+    "code": "WSAS",
+    "sources": [
+      {
+        "label": "Mundt JC, Marks IM, Shear MK, Greist JH. The Work and Social Adjustment Scale: a simple measure of impairment in functioning. Br J Psychiatry. 2002",
+        "url": "https://doi.org/10.1192/bjp.180.5.461"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 9,
+        "recommendations": [],
+        "title": "Subclinical or Minimal Impairment",
+        "text": "Your score is in the range the WSAS authors describe as subclinical. Your difficulties seem to have little effect on work, home, leisure and relationships right now."
+      },
+      {
+        "from": 10,
+        "to": 20,
+        "recommendations": [],
+        "title": "Significant Functional Impairment",
+        "text": "Your score is in the range the WSAS authors associate with significant functional impairment. People with scores in this range notice that their difficulties affect one or more areas such as work, home management or relationships. This is a self-assessment, not a diagnosis."
+      },
+      {
+        "from": 21,
+        "to": 40,
+        "recommendations": [],
+        "title": "Severe Functional Impairment",
+        "text": "Your score is in the range the WSAS authors associate with more severe impairment. People with scores in this range find it hard to manage several areas of life, such as work, home, leisure or close relationships. This is a self-assessment, not a diagnosis. Talking to a doctor or a mental health professional is recommended."
+      }
+    ],
+    "retake": "Retake in 1 month to see how your daily functioning is changing.",
+    "afterDays": 30
+  },
+  "RSE": {
+    "code": "RSE",
+    "sources": [
+      {
+        "label": "Rosenberg M. Society and the Adolescent Self-Image. Princeton University Press; 1965",
+        "url": "https://doi.org/10.1515/9781400876136"
+      },
+      {
+        "label": "NHS. Raising low self-esteem",
+        "url": "https://www.nhs.uk/mental-health/self-help/tips-and-support/raise-low-self-esteem/"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 14,
+        "recommendations": [
+          "Write down negative thoughts about yourself, then write evidence that challenges them, and keep a list of at least 5 positive things about yourself (NHS).",
+          "Notice what you are good at and make time for those activities (NHS).",
+          "Be kind to yourself: when you feel self-critical, think what you would say to a friend in the same situation (NHS).",
+          "Practise being assertive and saying \"no\" when you need to (NHS).",
+          "If low self-esteem is affecting your life, consider talking to a doctor or a therapist about talking therapies such as CBT (NHS)."
+        ],
+        "title": "Low Self-Esteem",
+        "text": "Your score suggests low self-esteem. People with scores in this range often doubt their abilities, focus on their flaws and find it hard to feel worthwhile, which can affect confidence and relationships."
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "recommendations": [],
+        "title": "Healthy Self-Esteem",
+        "text": "Your score is in the typical, healthy range of self-esteem. You seem to have a balanced view of yourself, seeing both your strengths and areas to grow. This helps you handle challenges and keep positive relationships."
+      },
+      {
+        "from": 26,
+        "to": 30,
+        "recommendations": [],
+        "title": "High Self-Esteem",
+        "text": "Your score suggests high self-esteem. You seem to feel confident and believe in your abilities, which supports resilience."
+      }
+    ],
+    "retake": "Retake in 3 months. Self-esteem changes slowly, so more frequent checks won't show meaningful differences.",
+    "afterDays": 90
+  },
+  "SWLS": {
+    "code": "SWLS",
+    "sources": [
+      {
+        "label": "Diener E, Emmons RA, Larsen RJ, Griffin S. The Satisfaction With Life Scale. J Pers Assess. 1985",
+        "url": "https://doi.org/10.1207/s15327752jpa4901_13"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 5,
+        "to": 14,
+        "recommendations": [],
+        "title": "Dissatisfied with Life",
+        "text": "Your score is in the dissatisfied range. You may feel stuck or unfulfilled in some areas of your life. This can be a useful signal to look at what you would like to change."
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "recommendations": [],
+        "title": "Average Life Satisfaction",
+        "text": "Your score is in the average range, from slightly below to slightly above neutral. Many things may be going fine, while some areas could feel less fulfilling than you would like."
+      },
+      {
+        "from": 26,
+        "to": 35,
+        "recommendations": [],
+        "title": "High Life Satisfaction",
+        "text": "Your score is in the satisfied range. You generally feel good about your circumstances and the direction your life is taking, even with normal ups and downs."
+      }
+    ],
+    "retake": "Retake in 3 months. Life satisfaction is a broad, stable judgement that is best compared over months.",
+    "afterDays": 90
+  },
+  "SCOFF": {
+    "code": "SCOFF",
+    "sources": [
+      {
+        "label": "Morgan JF, Reid F, Lacey JH. The SCOFF questionnaire: assessment of a new screening tool for eating disorders. BMJ. 1999",
+        "url": "https://doi.org/10.1136/bmj.319.7223.1467"
+      }
+    ],
+    "ranges": [
+      {
+        "from": 0,
+        "to": 1,
+        "recommendations": [],
+        "title": "Below the Screening Threshold",
+        "text": "Your score is below the SCOFF screening threshold of 2 points. Your relationship with food, eating and body image appears to be stable right now."
+      },
+      {
+        "from": 2,
+        "to": 5,
+        "recommendations": [],
+        "title": "Positive Screening Result",
+        "text": "Two or more \"yes\" answers is the SCOFF screening threshold, so your answers suggest that food, weight or body image may be causing you distress. This is a screening result, not a diagnosis. A doctor can do a proper assessment and help you find support."
+      }
+    ],
+    "retake": "Retake in 3 months, or sooner if your eating habits or feelings about food or your body change.",
+    "afterDays": 90
+  }
+}

@@ -1,0 +1,398 @@
+[
+  {
+    "code": "PHQ-9",
+    "intro": {
+      "id": "phq-9",
+      "title": "Cuestionario sobre la salud del paciente (PHQ-9)",
+      "questionsCount": 9,
+      "durationLabel": "2–5 min",
+      "description": "El cuestionario ayuda a evaluar la intensidad de los síntomas de depresión y se usa para la detección inicial, el seguimiento de los síntomas y la evaluación del tratamiento."
+    },
+    "prompt": "Durante las últimas 2 semanas, ¿qué tan seguido le han afectado cualquiera de los siguientes problemas?",
+    "hint": "Elija una opción para cada enunciado",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Poco interés o placer en hacer las cosas",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Se ha sentido decaído(a), deprimido(a), o sin esperanzas",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Dificultad para dormir o permanecer dormido(a), o ha dormido demasiado",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Se ha sentido cansado(a) o con poca energía",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Con poco apetito o ha comido en exceso",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "Se ha sentido mal con usted mismo(a) – o que es un fracaso o que ha quedado mal con usted mismo(a) o con su familia",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "text": "Ha tenido dificultad para concentrarse en cosas tales como leer el periódico o ver televisión",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "text": "¿Se ha estado moviendo o hablando tan lento que otras personas podrían notarlo?, o por el contrario – ha estado tan inquieto(a) o agitado(a), que se ha estado moviendo mucho más de lo normal",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q9",
+        "text": "Ha pensado que estaría mejor muerto(a) o se le ha ocurrido lastimarse de alguna manera",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Para nada"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kroenke K, Spitzer RL, Williams JBW, 2001",
+        "title": "The PHQ-9: validity of a brief depression severity measure",
+        "url": "https://doi.org/10.1046/j.1525-1497.2001.016009606.x"
+      }
+    ],
+    "translationSource": "Official PHQ-9 Spanish for Mexico, phqscreeners.com (no permission required to reproduce, translate, display or distribute)"
+  },
+  {
+    "code": "GAD-7",
+    "intro": {
+      "id": "gad-7",
+      "title": "Escala de trastorno de ansiedad generalizada (GAD-7)",
+      "questionsCount": 7,
+      "durationLabel": "2–3 min",
+      "description": "La escala ayuda a evaluar la intensidad de los síntomas de ansiedad y se usa para la detección inicial y el seguimiento de los síntomas."
+    },
+    "prompt": "Durante las últimas 2 semanas, ¿con qué frecuencia ha sentido molestias por los siguientes problemas?",
+    "hint": "Elija una opción para cada enunciado",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Sentirse nervioso/a, intranquilo/a o con los nervios de punta",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Nunca"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "No poder dejar de preocuparse o no poder controlar la preocupación",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Nunca"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Preocuparse demasiado por diferentes cosas",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Nunca"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Dificultad para relajarse",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Nunca"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Estar tan inquieto/a que es difícil permanecer sentado/a tranquilamente",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Nunca"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "Molestarse o ponerse irritable fácilmente",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Nunca"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "text": "Sentir miedo como si algo terrible pudiera pasar",
+        "answers": [
+          {
+            "value": 0,
+            "label": "Nunca"
+          },
+          {
+            "value": 1,
+            "label": "Varios días"
+          },
+          {
+            "value": 2,
+            "label": "Más de la mitad de los días"
+          },
+          {
+            "value": 3,
+            "label": "Casi todos los días"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Spitzer RL, Kroenke K, Williams JBW, Löwe B, 2006",
+        "title": "A brief measure for assessing generalized anxiety disorder: the GAD-7",
+        "url": "https://doi.org/10.1001/archinte.166.10.1092"
+      }
+    ],
+    "translationSource": "Official GAD-7 Spanish for Mexico, phqscreeners.com (no permission required to reproduce, translate, display or distribute)"
+  }
+]
