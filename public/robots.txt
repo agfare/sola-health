@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sola-app.health/sitemap.xml
+Sitemap: https://www.sola-app.health/sitemap.xml
 Sitemap: https://www.sola-app.health/tests/sitemap.xml

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sola-app.health/</loc>
+    <loc>https://www.sola-app.health/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sola-app.health/privacy</loc>
+    <loc>https://www.sola-app.health/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://sola-app.health/tos</loc>
+    <loc>https://www.sola-app.health/tos</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
