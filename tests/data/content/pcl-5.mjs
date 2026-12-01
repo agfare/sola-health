@@ -3,7 +3,7 @@ export default {
   intro:
     'The PCL-5 is a 20-question PTSD test developed by the U.S. National Center for PTSD. With your most stressful experience in mind, you rate how much each symptom has bothered you over the past month, and get a score from 0 to 80. It takes about 5–10 minutes, and you see your result right away.',
 
-  lastUpdated: '2026-11-28',
+  lastUpdated: '2026-12-01',
   reviewedBy: null,
 
   sections: [
@@ -82,6 +82,14 @@ export default {
     {
       q: 'Who created the PCL-5?',
       a: 'It was developed by researchers at the U.S. National Center for PTSD, part of the Department of Veterans Affairs, and updated for the DSM-5 in 2013.',
+    },
+    {
+      q: 'What does a PCL-5 score of 33 mean?',
+      a: 'A score of 33 is at the top of the 31 to 33 range that the National Center for PTSD suggests as a cutoff for probable PTSD. It does not confirm a diagnosis, but it is a clear reason to get a full assessment from a doctor or a mental health professional.',
+    },
+    {
+      q: 'Can I take the PCL-5 if the trauma happened years ago?',
+      a: 'Yes. The questions ask how much each problem has bothered you in the past month, not when the event happened. PTSD symptoms can last for years or appear long after the event, and they can still be treated.',
     },
     {
       q: 'Is this PTSD test free and private?',

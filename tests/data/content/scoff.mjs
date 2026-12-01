@@ -3,7 +3,7 @@ export default {
   intro:
     'The SCOFF is a short eating disorder screening test with 5 yes-or-no questions. It was designed to help doctors spot signs of anorexia and bulimia early. It takes about a minute, and you see your result right away.',
 
-  lastUpdated: '2026-11-28',
+  lastUpdated: '2026-12-01',
   reviewedBy: null,
 
   sections: [
@@ -66,6 +66,14 @@ export default {
     {
       q: 'What is one stone in kilograms?',
       a: 'One stone is 14 pounds, or about 6.35 kilograms.',
+    },
+    {
+      q: 'Can the SCOFF screen for ARFID?',
+      a: 'No. ARFID (avoidant/restrictive food intake disorder) means avoiding or restricting food because of sensory sensitivity, fear of choking or being sick, or low interest in eating, not because of weight or body shape. The SCOFF asks mostly about weight and shape, so it often misses ARFID. Separate questionnaires exist for it, such as the Nine Item ARFID Screen (NIAS). If you are worried, talk to a doctor.',
+    },
+    {
+      q: 'What does a SCOFF score of 1 mean?',
+      a: 'One "yes" answer is below the screening threshold of 2. It does not suggest an eating disorder on its own, but it does not rule one out either. If that answer reflects something that worries you, it is worth mentioning to a doctor.',
     },
     {
       q: 'Is this eating disorder test free and private?',

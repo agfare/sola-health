@@ -3,7 +3,7 @@ export default {
   intro:
     'The Satisfaction With Life Scale is a short, well-known test of how satisfied you are with your life as a whole. You rate 5 statements and get a score from 5 to 35. It takes about a minute, and you see your result right away.',
 
-  lastUpdated: '2026-11-28',
+  lastUpdated: '2026-12-01',
   reviewedBy: null,
 
   sections: [
@@ -57,6 +57,14 @@ export default {
     {
       q: 'How often should I take it?',
       a: 'Life satisfaction is fairly stable, so comparing your score every few months gives a clearer picture than retaking it often.',
+    },
+    {
+      q: 'What is the average SWLS score?',
+      a: 'In most studies in economically developed countries, average scores fall between about 20 and 24. So most people are near neutral or slightly satisfied with their lives, and a score in this range is very common.',
+    },
+    {
+      q: 'What does a score of 20 mean?',
+      a: 'Twenty is the neutral point of the scale: you are neither satisfied nor dissatisfied with your life overall. Looking at which statements you rated lowest can show what feels least right at the moment.',
     },
     {
       q: 'Is this test free and private?',

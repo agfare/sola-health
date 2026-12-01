@@ -3,7 +3,7 @@ export default {
   intro:
     'The Work and Social Adjustment Scale (WSAS) is a 5-question test of how much your current difficulties affect your daily life: work, home, free time and relationships. You get a score from 0 to 40. It takes about 2 minutes, and you see your result right away.',
 
-  lastUpdated: '2026-11-28',
+  lastUpdated: '2026-12-01',
   reviewedBy: null,
 
   sections: [
@@ -67,6 +67,14 @@ export default {
     {
       q: 'How is the WSAS different from the PHQ-9 or GAD-7?',
       a: 'The PHQ-9 and GAD-7 measure symptoms of depression and anxiety. The WSAS measures how much your difficulties affect work, home, leisure and relationships. Using them together gives a fuller picture.',
+    },
+    {
+      q: 'What does a WSAS score of 15 mean?',
+      a: 'A score of 15 is in the 10 to 20 range. The authors linked this range to significant impairment: your difficulties are noticeably affecting at least one area of daily life, even if the symptoms themselves are not severe. It is a good time to think about support.',
+    },
+    {
+      q: 'Is the WSAS a reliable test?',
+      a: "Yes. In the original study, the WSAS showed good reliability and agreed well with clinicians' ratings of how severe a problem was. It also changes when people improve, which is why therapy services use it to track progress.",
     },
     {
       q: 'Is this test free and private?',
