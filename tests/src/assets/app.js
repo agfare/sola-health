@@ -96,7 +96,7 @@ ${recs}
 <div class="cta">
   <p class="cta-title">${esc(t.ctaTitle)}</p>
   <p>${esc(fmt(t.ctaText, { code: data.code }))}</p>
-  <a class="btn-primary cta-button" href="${esc(data.appStore)}" target="_blank" rel="noopener" data-event="appstore_click" data-placement="result">${esc(t.ctaButton)}</a>
+  <a class="btn-primary cta-button" href="${esc(data.appStore)}" target="_blank" rel="noopener" data-store="ios" data-placement="result">${esc(t.ctaButton)}</a>
   <div class="cta-qr"></div>
 </div>
 <button type="button" class="btn-text" id="retake">${esc(t.retake)}</button>`;
@@ -152,10 +152,10 @@ ${recs}
   }
 
   function bindAppStoreClicks(scope = document) {
-    scope.querySelectorAll('[data-event="appstore_click"]').forEach((a) => {
+    scope.querySelectorAll('[data-store]').forEach((a) => {
       if (a.dataset.bound) return;
       a.dataset.bound = '1';
-      a.addEventListener('click', () => track('appstore_click', { placement: a.dataset.placement }));
+      a.addEventListener('click', () => track('store_link_clicked', { store: a.dataset.store, placement: a.dataset.placement }));
     });
   }
 })();
