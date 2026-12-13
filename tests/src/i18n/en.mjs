@@ -62,9 +62,10 @@ export default {
     range: 'Range {from}–{to}',
     whatHelps: 'What can help',
     whenRetake: 'When to retake',
-    ctaTitle: 'See how it changes over time',
-    ctaText: "Retake the {code} in Sola when it's due, and track your mood with quick daily check-ins.",
-    ctaButton: 'Download Sola for iPhone',
+    ctaTitle: 'Track how your score changes',
+    ctaText:
+      'One score is a snapshot. Sola keeps your {code} results in one place, shows when to retake it, and adds a 1-minute daily mood check-in.',
+    ctaButton: 'Get Sola for iPhone',
     retake: 'Take the test again',
     crisis: `<div class="crisis" role="alert">
   <h3>You don't have to go through this alone</h3>

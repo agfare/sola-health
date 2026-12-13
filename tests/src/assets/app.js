@@ -84,21 +84,26 @@
       ? `<h3>${esc(t.whatHelps)}</h3><ul class="recs">${range.recommendations.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>`
       : '';
 
+    // Without a crisis block the app offer comes right after the score, where people still are.
+    // With one, the crisis help stays first and the offer waits at the bottom.
+    const cta = `<div class="cta${critical ? '' : ' cta-top'}">
+  <p class="cta-title">${esc(t.ctaTitle)}</p>
+  <p>${esc(fmt(t.ctaText, { code: data.code }))}</p>
+  <a class="btn-primary cta-button" href="${esc(data.appStore)}" target="_blank" rel="noopener" data-store="ios" data-placement="${critical ? 'result' : 'result-top'}">${esc(t.ctaButton)}</a>
+  <div class="cta-qr"></div>
+</div>`;
+
     result.innerHTML = `${crisis}
 <p class="result-label">${esc(t.yourResult)}</p>
 <p class="score">${score} <span>${esc(t.points)}</span></p>
 <p class="score-range">${esc(fmt(t.range, { from: range.from, to: range.to }))}</p>
 <h2>${esc(range.title)}</h2>
 <p>${esc(range.text)}</p>
+${critical ? '' : cta}
 ${recs}
 <h3>${esc(t.whenRetake)}</h3>
 <p>${esc(data.retake)}</p>
-<div class="cta">
-  <p class="cta-title">${esc(t.ctaTitle)}</p>
-  <p>${esc(fmt(t.ctaText, { code: data.code }))}</p>
-  <a class="btn-primary cta-button" href="${esc(data.appStore)}" target="_blank" rel="noopener" data-store="ios" data-placement="result">${esc(t.ctaButton)}</a>
-  <div class="cta-qr"></div>
-</div>
+${critical ? cta : ''}
 <button type="button" class="btn-text" id="retake">${esc(t.retake)}</button>`;
 
     const qrTemplate = document.getElementById('qr-template');
