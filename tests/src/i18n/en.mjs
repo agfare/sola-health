@@ -64,7 +64,7 @@ export default {
     whenRetake: 'When to retake',
     ctaTitle: 'Track how your score changes',
     ctaText:
-      'One score is a snapshot. Sola keeps your {code} results in one place, shows when to retake it, and adds a 1-minute daily mood check-in.',
+      'One score is a snapshot. Sola keeps your {code} results in one place, shows when to retake it, and adds a 1-minute daily mood check-in. Free for 30 days.',
     ctaButton: 'Get Sola for iPhone',
     retake: 'Take the test again',
     crisis: `<div class="crisis" role="alert">
