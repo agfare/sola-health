@@ -218,6 +218,30 @@ h3 {
   text-decoration: underline;
 }
 
+.legal-note {
+  margin: 0 0 1.5em;
+  padding: 16px 20px;
+  border-radius: 16px;
+  background: var(--card-1-bg);
+}
+
+.legal-note > :last-child {
+  margin-bottom: 0;
+}
+
+.legal-button {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--main);
+  color: var(--main-contrast);
+  font-weight: 500;
+}
+
+.legal-button:hover {
+  opacity: 0.8;
+}
+
 @media (width <= 1024px) {
   h1,
   h2,
