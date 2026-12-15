@@ -191,6 +191,8 @@ h3 {
   width: 100%;
   padding: 40px 16px 80px;
   text-wrap: wrap;
+  /* Long URLs printed in full (e.g. opt-out links) must wrap on phones instead of widening the page. */
+  overflow-wrap: anywhere;
 }
 
 .legal h2,

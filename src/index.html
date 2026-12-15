@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
 
     <script>
     !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}p||((p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",p.onerror=function(){p=null},(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r));var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="Hh Wh Vh Gh Zh Xh init Ad Rd $d Td Ld Oc Ed Dd kd Hd Ud Wd Vd Gd Jd capture getExtension Pd Rr Md Id calculateEventProperties Zd Kd register register_once register_for_session unregister unregister_for_session iv xd Xd getFeatureFlag getFeatureFlagPayload getFeatureFlagResult getAllFeatureFlags isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys onActiveMatchingSurveysChanged renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync nv identify setPersonProperties unsetPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset sv shutdown setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty tv qd createPersonProfile setInternalOrTestUser ev rd nd opt_in_capturing opt_out_capturing sd has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Nd debug Fc Ds getPageViewId captureTraceFeedback captureTraceMetric bd".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -11,87 +11,317 @@
         person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
     })
 </script>
-    
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Sola Health helps women track daily mental health patterns, detect risks early, and share clearer insights with doctors."
-    />
-    <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#121212" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sola — Your mental health companion for iPhone</title>
+<meta name="description" content="Sola remembers how you've been, day after day, so changes in your mood, sleep and energy show up early, and turns them into a report you can bring to your doctor. Every feature free for 30 days.">
+<meta name="apple-itunes-app" content="app-id=6805098957">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="gRP87y435dJUby8KAm1I0jGzQgHmXycmOTm9mtvKG5I">
+<link rel="icon" href="favicon.png">
+<link rel="canonical" href="https://www.sola-app.health/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sola-app.health/">
+<meta property="og:title" content="Sola — Your mental health companion for iPhone">
+<meta property="og:description" content="Sola remembers how you've been, day after day, so changes in your mood, sleep and energy show up early, and turns them into a report you can bring to your doctor. Every feature free for 30 days.">
+<meta property="og:image" content="https://www.sola-app.health/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sola — Your mental health companion for iPhone">
+<meta name="twitter:description" content="Sola remembers how you've been, day after day, so changes in your mood, sleep and energy show up early, and turns them into a report you can bring to your doctor. Every feature free for 30 days.">
+<meta name="twitter:image" content="https://www.sola-app.health/og-image.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Sola Health","legalName":"Sola Health PSA","url":"https://www.sola-app.health/","logo":"https://www.sola-app.health/og-image.jpg","description":"Sola remembers how you’ve been, day after day, so changes in your mood, sleep and energy show up early, and turns them into a report you can bring to your doctor. Every feature free for 30 days."}
+</script>
+<style>
+@font-face{font-family:Manrope;src:url(/landing/fonts/Manrope-VariableFont.woff2) format("woff2");font-weight:200 800;font-display:swap}
+/* ===== Tokens (Sola style: design/sola-style.md) =====
+   Type: 6 sizes. Radius: 3 values. Spacing: 8-pt steps. Color: only on clickable things (links, buttons). Everything else is neutral. */
+:root{
+  --black:#292929;--white:#fff;--bg:#f7f7f7;--line:#eaeaea;--grey-100:#f0f0f0;--grey-600:#7f7f7f;--grey-700:#696969;
+  --blue:#3768df;--blue-100:#ebf0fc;--grad:linear-gradient(136.42deg,#268fff 4.8%,#3e55d0 99.39%);
+  --fs-display:56px;--fs-h2:36px;--fs-h3:18px;--fs-body:16px;--fs-small:14px;--fs-caption:12px;
+  --r-block:24px;--r-control:16px;--r-round:999px;
+  --pad:32px;--gap:16px;--section:72px;--head-gap:32px;
+  --shadow:0 4px 12px #8e8e8e33;--max:1120px;--gutter:24px;
+}
+@media (max-width:760px){:root{--fs-display:36px;--fs-h2:28px;--pad:24px;--section:48px;--head-gap:24px;--gutter:20px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"SF Pro Display",Manrope,system-ui,sans-serif;color:var(--black);background:var(--bg);font-size:var(--fs-body);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+h1{font-size:var(--fs-display);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+h2{font-size:var(--fs-h2);font-weight:800;line-height:1.15;letter-spacing:-.02em}
+h3{font-size:var(--fs-h3);font-weight:700;line-height:1.35}
+.lead{font-size:var(--fs-h3);color:var(--grey-700)}
+.muted{color:var(--grey-700)}
+.small{font-size:var(--fs-small);color:var(--grey-700)}
+.eyebrow{display:block;font-size:var(--fs-caption);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-600);margin-bottom:12px}
 
-    <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="favicon.png" />
-    <link rel="canonical" href="https://www.sola-app.health/" />
+/* ===== Layout: one container, one left edge ===== */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+section{padding:var(--section) 0 0;scroll-margin-top:64px}
+main>section:last-child{padding-bottom:var(--section)}
+.head{max-width:640px;margin-bottom:var(--head-gap)}
+.head .lead{margin-top:12px}
+.head .more{display:inline-block;margin-top:12px;font-weight:600;text-decoration:none}
+.head .more:hover{text-decoration:underline}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
+@media (max-width:900px){.split{grid-template-columns:1fr;gap:32px}.grid3,.grid2{grid-template-columns:1fr}}
 
-    <meta
-      name="google-site-verification"
-      content="gRP87y435dJUby8KAm1I0jGzQgHmXycmOTm9mtvKG5I"
-    />
+/* ===== One block: white card, same radius, same padding ===== */
+.card{background:var(--white);border-radius:var(--r-block);box-shadow:var(--shadow);padding:var(--pad)}
+.card h3+p{margin-top:8px;color:var(--grey-700)}
 
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.sola-app.health/" />
-    <meta
-      property="og:title"
-      content="Sola Health - Your companion for mental health & daily well-being"
-    />
-    <meta
-      property="og:description"
-      content="Sola Health helps women track daily mental health patterns, spot risks early, and bring clearer, doctor-ready insights to appointments."
-    />
-    <meta
-      property="og:image"
-      content="https://www.sola-app.health/og-image.jpg"
-    />
+/* ===== Lists: only two kinds ===== */
+/* 1. bullets */
+.bullets{list-style:none;padding:0;margin-top:16px;display:grid;gap:8px;font-weight:600}
+.bullets li{display:flex;gap:12px;align-items:baseline}
+.bullets li::before{content:"";width:8px;height:8px;border-radius:var(--r-round);background:var(--grey-600);flex:none;transform:translateY(-2px)}
+/* 2. rows with dividers, inside a card */
+.rows{list-style:none;padding:0 var(--pad);background:var(--white);border-radius:var(--r-block);box-shadow:var(--shadow)}
+.rows>li+li{border-top:1px solid var(--line)}
+.rows>li>a,.rows .row,.rows summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;color:var(--black);text-decoration:none;font-weight:600}
+.rows .code{font-weight:400;color:var(--grey-600)}
+.rows .end{font-size:var(--fs-small);font-weight:600;white-space:nowrap}
+.rows>li>a .end{color:var(--blue)}
+.rows .row .end{color:var(--grey-600)}
+.rows>li>a:hover .end{text-decoration:underline}
+.rows summary{cursor:pointer;list-style:none}
+.rows summary::-webkit-details-marker{display:none}
+.rows summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1;font-weight:400}
+.rows details[open] summary::after{content:"–"}
+.rows details p{padding:0 0 16px;color:var(--grey-700);max-width:760px}
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Sola Health - Your companion for mental health & daily well-being"
-    />
-    <meta
-      name="twitter:description"
-      content="Sola Health helps women track daily mental health patterns, spot risks early, and bring clearer, doctor-ready insights to appointments."
-    />
-    <meta
-      name="twitter:image"
-      content="https://www.sola-app.health/og-image.jpg"
-    />
+/* ===== Controls ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:var(--r-control);padding:12px 20px;font-weight:700;font-size:var(--fs-body);text-decoration:none}
+.btn-primary{background:var(--grad);color:#fff}
+.btn-outline{color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue)}
+.badge{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;border-radius:var(--r-control);padding:10px 20px 10px 16px;text-decoration:none;line-height:1}
+.badge svg{width:24px;height:28px;fill:#fff}
+.badge small{display:block;font-size:var(--fs-caption);font-weight:600;margin-bottom:4px}
+.badge b{display:block;font-size:var(--fs-h3);font-weight:700}
+.qr{display:none;align-items:center;gap:12px;background:var(--white);border-radius:var(--r-control);padding:8px 16px 8px 8px;box-shadow:var(--shadow)}
+.qr img{width:72px;height:72px}
+.qr span{font-size:var(--fs-small);font-weight:600;line-height:1.35;max-width:120px;color:var(--black)}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){.qr{display:inline-flex}}
+.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:32px}
 
-    <title>Sola Health - Your companion for mental health & daily well-being</title>
+/* ===== Header / footer ===== */
+.top{position:sticky;top:0;z-index:20;background:#f7f7f7e6;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:32px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:var(--fs-h3);color:var(--black);text-decoration:none}
+.brand img{width:28px;height:28px}
+.nav{display:flex;gap:24px;margin-left:auto}
+.nav a{white-space:nowrap;color:var(--black);text-decoration:none;font-size:var(--fs-small);font-weight:600}
+.nav a:hover{color:var(--blue)}
+.top .btn{padding:8px 16px;font-size:var(--fs-small)}
+@media (max-width:900px){.nav{display:none}.top .btn{margin-left:auto}}
+footer{border-top:1px solid var(--line);padding:32px 0}
+footer .wrap{display:grid;gap:16px}
+footer nav{display:flex;gap:24px;flex-wrap:wrap}
+footer a{color:var(--grey-700);text-decoration:none;font-size:var(--fs-small)}
+footer a:hover{color:var(--blue)}
 
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Sola Health",
-        "url": "https://www.sola-app.health/",
-        "logo": "https://www.sola-app.health/og-image.jpg",
-        "description": "Sola Health helps women track daily mental health patterns and share clearer insights with doctors."
-      }
-    </script>
+/* ===== Phone mockup: one size everywhere ===== */
+.phone{width:240px;aspect-ratio:1290/2796;border-radius:40px;background:#1c1c1e;padding:9px;box-shadow:0 24px 48px -20px #0000004d;flex:none}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:31px}
+.visual{display:flex;justify-content:center}
+
+/* hero */
+.hero{padding-top:var(--section)}
+.hero h1{margin-bottom:16px}
+.price-line{margin-top:16px}
+.price-line b{color:var(--black)}
+
+/* steps: four equal columns, phone on top */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.step .visual{margin-bottom:24px}
+.num{font-size:var(--fs-caption);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-600);margin-bottom:8px}
+.step p{margin-top:8px;color:var(--grey-700)}
+@media (max-width:1060px){.steps{grid-template-columns:repeat(2,1fr);row-gap:48px}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* situations: problem first, then how Sola helps */
+.card .answer{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);color:var(--black)}
+
+/* final CTA: text left, store button right, fills the container */
+.cta{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.cta .actions{margin-top:0}
+.crisis{margin-top:24px}
+
+</style>
 
     <script
       data-goatcounter="https://mentalic.goatcounter.com/count"
       async
       src="//gc.zgo.at/count.js"
     ></script>
-  </head>
+</head>
+<body>
 
-  <body>
-    <!-- @include src/components/header/header.html -->
-    <main class="main">
-      <!-- @include src/components/hero/hero.html -->
-      <!-- @include src/components/problem/problem.html -->
-      <!-- @include src/components/for-whom/for-whom.html -->
-      <!-- @include src/components/about-product/about-product.html -->
-      <!-- @include src/components/how-app-works/how-app-works.html -->
-      <!-- @include src/components/advantages/advantages.html -->
-      <!-- @include src/components/email/email.html -->
-    </main>
-    <!-- @include src/components/footer/footer.html -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/landing/img/logo.svg" alt="">Sola</a>
+    <nav class="nav">
+      <a href="#for">Who it's for</a>
+      <a href="#how">How it works</a>
+      <a href="#why">Why Sola</a>
+      <a href="/tests/" target="_blank" rel="noopener">Free self-tests</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary" href="https://apps.apple.com/app/id6805098957?pt=129359238&amp;ct=web-landing-header&amp;mt=8" data-store="ios" data-placement="header" target="_blank" rel="noopener">Get the app</a>
+  </div>
+</header>
 
-    <script type="module" src="./main.js"></script>
-  </body>
+<main>
+
+<!-- 1. HERO: mission + idea, store button, one screenshot -->
+<section class="hero">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Your mental health companion for iPhone</span>
+      <h1>Notice what's changing before it grows</h1>
+      <p class="lead">Sola remembers how you've been, day after day, so a change in your mood, sleep or energy shows up early. When it's time to see a doctor or therapist, you bring a report instead of a vague memory.</p>
+      <div class="actions"><a class="badge" href="https://apps.apple.com/app/id6805098957?pt=129359238&amp;ct=web-landing-hero&amp;mt=8" data-store="ios" data-placement="hero" target="_blank" rel="noopener" aria-label="Download on the App Store"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><div class="qr"><img src="/landing/img/qr.svg" alt="QR code to download Sola"><span>Scan with your iPhone camera</span></div></div>
+      <p class="small price-line"><b>Every feature free for 30 days</b>, no card needed. Then $7.99/month or $79.99/year. <a href="#faq">Details</a></p>
+    </div>
+    <div class="visual"><div class="phone"><img src="/landing/img/diary-notes.jpg" alt="Sola diary with a week of check-ins"></div></div>
+  </div>
+</section>
+
+<!-- 2. SITUATIONS: name the problem first -->
+<section id="for">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Who it's for</span>
+      <h2>Sola is for moments like these</h2>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>You've felt off for a while, but can't say since when</h3><p class="answer">A daily check-in shows when it started and what else changed then: sleep, energy, how your body felt.</p></div>
+      <div class="card"><h3>You're not sure if it's a bad week or something more</h3><p class="answer">Take a self-test doctors use, like PHQ-9 for depression or GAD-7 for anxiety, and see what your score means.</p></div>
+      <div class="card"><h3>Your appointment is short, and you blank on how the month went</h3><p class="answer">Download a report of your weeks and test results and bring it along, instead of remembering on the spot.</p></div>
+      <div class="card"><h3>You started a new medication and want to see how it's going</h3><p class="answer">Get reminders to take it, and watch your mood, sleep and energy week by week alongside it.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. HOW IT WORKS: step by step, not detailed -->
+<section id="how">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">How it works</span>
+      <h2>Four steps from a feeling to facts</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="visual"><div class="phone"><img src="/landing/img/checkin-energy.jpg" alt="Check-in question about energy"></div></div><div class="num">Step 1</div><h3>Check in daily</h3><p>A few quick questions, about a minute.</p></div>
+      <div class="step"><div class="visual"><div class="phone"><img src="/landing/img/diary-sleep.jpg" alt="Weekly sleep chart in the diary"></div></div><div class="num">Step 2</div><h3>See what's changing</h3><p>Sola keeps your history, so a shift stands out early.</p></div>
+      <div class="step"><div class="visual"><div class="phone"><img src="/landing/img/tests-grid.jpg" alt="List of self-tests"></div></div><div class="num">Step 3</div><h3>Check with a self-test</h3><p>Nine questionnaires used by doctors and researchers.</p></div>
+      <div class="step"><div class="visual"><div class="phone"><img src="/landing/img/result-sources.jpg" alt="Test result with next steps and sources"></div></div><div class="num">Step 4</div><h3>Bring a report</h3><p>Download a report and talk it through with your doctor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. WHY SOLA: the selling block -->
+<section id="why">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Why Sola</span>
+      <h2>Not just another mood tracker</h2>
+      <p class="lead">Most trackers ask how you feel today and stop there. Sola is built to stay with you for years and help you act on what it sees.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>It remembers, so you don't have to</h3><p>Every check-in adds to your history. Months later, you can see what your normal looks like and when things started to drift from it.</p></div>
+      <div class="card"><h3>The whole picture, not only mood</h3><p>Mood, sleep, energy and physical symptoms in one check-in, because how you sleep and how your body feels are part of how you are.</p></div>
+      <div class="card"><h3>Tracking and self-tests in one place</h3><p>Nine questionnaires used by doctors and researchers, each with the study it comes from, right next to your diary. Seven are also <a href="/tests/" target="_blank" rel="noopener">free to try online</a>.</p></div>
+      <div class="card"><h3>A report for your doctor</h3><p>Download a report of your check-ins and test results, so your doctor or therapist sees weeks of data, not one day's memory.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TRUST -->
+<section id="trust">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Trust</span>
+      <h2>Why you can rely on it</h2>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>Questionnaires from published research</h3><p>PHQ-9, GAD-7, PCL-5 and the others come from peer-reviewed studies, and every test lists its sources.</p></div>
+      <div class="card"><h3>Honest about its limits</h3><p>A self-test is a self-check, not a diagnosis. When a result is high, Sola suggests talking to a doctor or mental health professional.</p></div>
+      <div class="card"><h3>A registered EU company</h3><p>Sola is made by Sola Health PSA in Gdańsk, Poland, and handles your data under the EU's GDPR.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. DATA -->
+<section id="privacy">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Your data</span>
+      <h2>How we keep your diary</h2>
+      <p class="lead">How you feel is personal. Here is what happens to your data.</p>
+      <a class="more" href="/privacy">Read the privacy policy</a>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>Encrypted</h3><p>Your check-ins and notes are stored on our servers so you don't lose them, encrypted in transit and at rest.</p></div>
+      <div class="card"><h3>Yours to delete</h3><p>Delete your account and all your data right in the app, at any time.</p></div>
+      <div class="card"><h3>Web tests stay in your browser</h3><p>The free online tests are scored on your device. We don't receive your answers, only anonymous stats such as whether a test was finished and its score.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. FAQ with price -->
+<section id="faq">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Before you start</h2>
+    </div>
+    <ul class="rows">
+      <li><details open><summary>How much does it cost?</summary><p>Every feature is free for your first 30 days, no card needed, and nothing is charged when they end. After that, Sola is <b>$7.99 a month</b> or <b>$79.99 a year</b> (about $6.67 a month), if you choose to subscribe. Cancel anytime in your Apple ID settings. Prices are in US dollars; the App Store shows your local price before you pay.</p></details></li>
+      <li><details><summary>Is Sola a diagnosis or a replacement for therapy?</summary><p>No. Sola helps you track how you feel and take self-tests, which are self-checks, not diagnoses. It doesn't replace a doctor or therapist, but it can make conversations with them easier.</p></details></li>
+      <li><details><summary>Which self-tests are there?</summary><p>Nine in the app: depression (PHQ-9), anxiety (GAD-7), stress (PSS-10), insomnia (ISI), PTSD (PCL-5), eating disorders (SCOFF), self-esteem (Rosenberg), life satisfaction (SWLS) and work and social life (WSAS). Seven are free online with no sign-up: <a href="/tests/phq-9/" target="_blank" rel="noopener">PHQ-9</a>, <a href="/tests/gad-7/" target="_blank" rel="noopener">GAD-7</a>, <a href="/tests/pcl-5/" target="_blank" rel="noopener">PCL-5</a>, <a href="/tests/scoff/" target="_blank" rel="noopener">SCOFF</a>, <a href="/tests/rse/" target="_blank" rel="noopener">Rosenberg</a>, <a href="/tests/swls/" target="_blank" rel="noopener">SWLS</a> and <a href="/tests/wsas/" target="_blank" rel="noopener">WSAS</a>.</p></details></li>
+      <li><details><summary>Is there an Android version?</summary><p>Not yet. Sola is available for iPhone and iPad.</p></details></li>
+      <li><details><summary>Which languages does the app support?</summary><p>English for now.</p></details></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 8. CTA -->
+<section>
+  <div class="wrap">
+    <div class="card cta">
+      <div>
+        <h2>Start noticing today</h2>
+        <p class="lead" style="margin-top:12px">A minute a day. Every feature is free for your first 30 days.</p>
+      </div>
+      <div class="actions"><a class="badge" href="https://apps.apple.com/app/id6805098957?pt=129359238&amp;ct=web-landing-final&amp;mt=8" data-store="ios" data-placement="final" target="_blank" rel="noopener" aria-label="Download on the App Store"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><div class="qr"><img src="/landing/img/qr.svg" alt="QR code to download Sola"><span>Scan with your iPhone camera</span></div></div>
+    </div>
+    <p class="small crisis">If you're in crisis or thinking about harming yourself, call your local emergency number (<b>112</b> in the EU, <b>911</b> in the US). In the US you can also call or text <b>988</b>. In the UK and Ireland, call Samaritans on <b>116 123</b>. In other countries, find a helpline in the <a href="https://www.iasp.info/crisis-centres-helplines/" target="_blank" rel="noopener">IASP crisis centre directory</a> or at <a href="https://findahelpline.com/" target="_blank" rel="noopener">findahelpline.com</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/landing/img/logo.svg" alt="">Sola</a>
+    <nav>
+      <a href="/tests/" target="_blank" rel="noopener">Free self-tests</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/tos">Terms</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdC-kvfT5vp0ITUdxSZDyJYExJvkep9kQ4SNvL68xFr8jwW9w/viewform" target="_blank" rel="noopener">Contact us</a>
+    </nav>
+    <p class="small">© 2026 Sola Health PSA · ul. Obrońców Westerplatte 24 lok. 2A, 80-317 Gdańsk, Poland</p>
+  </div>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
 </html>

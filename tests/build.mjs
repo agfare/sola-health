@@ -223,6 +223,13 @@ ${analyticsSnippet()}
 <body>
 <header class="site-header">
   <a class="brand" href="/"><img src="${assets}/img/logo.svg" alt="" width="28" height="28"><span>Sola</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#for">${esc(t.header.nav.for)}</a>
+    <a href="/#how">${esc(t.header.nav.how)}</a>
+    <a href="/#why">${esc(t.header.nav.why)}</a>
+    <a href="${locale.home}"${path === locale.home ? ' aria-current="page"' : ''}>${esc(t.header.nav.tests)}</a>
+    <a href="/#faq">${esc(t.header.nav.faq)}</a>
+  </nav>
   <div class="header-actions">
     ${switcher}
     <a class="header-link" href="${esc(appStoreLink(locale.lang === 'en' ? 'header' : `${locale.lang}-header`))}" target="_blank" rel="noopener" data-store="ios" data-placement="header">${esc(t.header.getApp)}</a>

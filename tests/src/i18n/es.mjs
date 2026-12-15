@@ -11,7 +11,7 @@ export default {
   dateLocale: 'es-MX',
   languageName: 'Español',
 
-  header: { getApp: 'Descargar la app', home: 'Tests' },
+  header: { getApp: 'Descargar la app', home: 'Tests', nav: { for: 'Para quién', how: 'Cómo funciona', tests: 'Tests', why: 'Por qué Sola', faq: 'Preguntas' } },
   footer: [
     'Estos tests son autoevaluaciones, no un diagnóstico. Si te preocupa tu salud mental, habla con un médico o un profesional de salud mental.',
     'Si estás en crisis o piensas en hacerte daño, llama al número de emergencias de tu país. En México, llama a la Línea de la Vida al <a href="tel:8009112000">800 911 2000</a>. En Estados Unidos, llama al <a href="tel:988">988</a> y presiona 2. En España, llama al <a href="tel:024">024</a>. En otros países, busca ayuda en <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a>.',

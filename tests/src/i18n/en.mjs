@@ -9,7 +9,7 @@ export default {
   dateLocale: 'en-US',
   languageName: 'English',
 
-  header: { getApp: 'Get the app', home: 'Tests' },
+  header: { getApp: 'Get the app', home: 'Tests', nav: { for: "Who it's for", how: 'How it works', tests: 'Free self-tests', why: 'Why Sola', faq: 'FAQ' } },
   footer: [
     'These tests are self-assessments, not a diagnosis. If you are worried about your mental health, talk to a doctor or a mental health professional.',
     'If you are in crisis or thinking about harming yourself, call your local emergency number. In the US, call or text <a href="tel:988">988</a>. In the UK and Ireland, call Samaritans on <a href="tel:116123">116 123</a>. Elsewhere, find a helpline at <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a>.',
