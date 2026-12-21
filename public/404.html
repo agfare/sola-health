@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Sola</title>
+    <script>
+      // /open/... is an app link (Universal Link). With the app installed iOS opens it there;
+      // without it, send people to the App Store. Any other missing page goes to the home page.
+      (function () {
+        var path = location.pathname;
+        var isAppLink = path === '/open' || path.indexOf('/open/') === 0;
+        location.replace(
+          isAppLink
+            ? 'https://apps.apple.com/app/apple-store/id6805098957?pt=129359238&ct=SolaOpenLink&mt=8'
+            : '/',
+        );
+      })();
+    </script>
+  </head>
+  <body>
+    <p><a href="https://apps.apple.com/app/id6805098957">Get Sola on the App Store</a></p>
+  </body>
+</html>

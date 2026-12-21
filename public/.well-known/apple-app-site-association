@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["SFGBAXC977.health.solaapp.app"],
+        "components": [
+          { "/": "/open", "comment": "Sola app home" },
+          { "/": "/open/*", "comment": "In-app screens, e.g. /open/test/pss-10" }
+        ]
+      }
+    ]
+  }
+}
