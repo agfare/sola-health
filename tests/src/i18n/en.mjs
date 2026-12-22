@@ -66,6 +66,23 @@ export default {
     ctaText:
       'One score is a snapshot. Sola keeps your {code} results in one place, shows when to retake it, and adds a 1-minute daily mood check-in. Free for 30 days.',
     ctaButton: 'Get Sola for iPhone',
+    // Accent offer under a result without the crisis block.
+    heroTitle: 'Save this score and see where it goes',
+    heroText: 'Sola keeps your {code} results, reminds you when to retake it and shows the trend. Plus a 1-minute daily mood check-in.',
+    heroToday: 'Today',
+    heroNext: 'Next check',
+    heroLater: 'After that',
+    heroButton: 'Get Sola — free for 30 days',
+    heroNote: 'iPhone app · No card needed',
+    stickyText: 'Track your {code} score in Sola',
+    stickyButton: 'Get the app',
+    stickyClose: 'Hide',
+    retakeButton: 'Get a retake reminder in Sola',
+    // Calm offer right under the crisis block: practices, not score tracking.
+    crisisAppTitle: 'For the hard moments in between',
+    crisisAppText: 'Short practices you can open any time, plus a 1-minute daily check-in to see how you are doing.',
+    crisisPractices: ['Box breathing', 'Grounding', 'Clear the fog'],
+    crisisAppNote: "Sola isn't a crisis service. If you're in danger, call the numbers above.",
     retake: 'Take the test again',
     crisis: `<div class="crisis" role="alert">
   <h3>You don't have to go through this alone</h3>
