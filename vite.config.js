@@ -208,11 +208,11 @@ function distPngToWebpPlugin() {
   };
 }
 
-/** Dev/preview: serve /privacy and /tos from privacy.html and tos.html, as GitHub Pages does. */
+/** Dev/preview: serve /privacy, /tos and /delete-account from their .html files, as GitHub Pages does. */
 function extensionlessPagesPlugin() {
   const rewrite = (req, _res, next) => {
     const path = req.url.split("?")[0];
-    if (path === "/privacy" || path === "/tos") {
+    if (path === "/privacy" || path === "/tos" || path === "/delete-account") {
       req.url = req.url.replace(path, `${path}.html`);
     }
     next();
@@ -317,6 +317,7 @@ export default defineConfig({
         main: resolve("src/index.html"),
         privacy: resolve("src/privacy.html"),
         tos: resolve("src/tos.html"),
+        "delete-account": resolve("src/delete-account.html"),
       },
       output: {
         entryFileNames: "[name]-[hash].js",
