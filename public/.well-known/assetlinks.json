@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "health.solaapp.app",
+      "sha256_cert_fingerprints": [
+        "51:03:C2:13:5A:EA:15:09:FF:87:72:35:1F:2B:04:DC:AC:F4:D5:A2:D8:7B:7E:0C:EA:2D:05:0F:6E:37:0C:A0",
+        "9E:1D:60:F2:AA:FC:0C:16:F0:07:A4:1B:7A:3A:80:46:97:01:F0:55:80:1B:9A:0D:B3:14:B8:47:94:CB:27:2F",
+        "37:D8:F8:6E:98:18:43:46:AB:17:AA:4A:19:8A:CF:51:79:59:69:1D:DA:A4:F5:FD:BA:4E:A8:83:EF:80:C5:ED"
+      ]
+    }
+  }
+]
